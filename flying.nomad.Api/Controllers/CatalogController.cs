@@ -42,7 +42,7 @@ public class CatalogController : ControllerBase {
         if (item == null) {
             return NotFound();
         }
-        return Ok();
+        return Ok(item);
     }
     
     /*
